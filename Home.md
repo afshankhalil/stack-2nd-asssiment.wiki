@@ -51,11 +51,14 @@ public void display()
     if(isEmpty()==true)
 
     {
+
         System.out.println("stack is empty");
 
     }
     else
     {
+
+
         System.out.println("\ndisplay the stack elements:");
 
         for(int c=this.top;c>=0;c--)
@@ -80,6 +83,7 @@ public int pop(){
     }
     else
     {
+
         System.out.print("pop element=");
 
         num=this.stk[this.top];
@@ -96,6 +100,7 @@ public int pop(){
 public static void main(String[] args)
 
 {
+
     Stack stkObj=new Stack();
 
     stkObj.push(55);
@@ -110,4 +115,5 @@ public static void main(String[] args)
 
     stkObj.display();
 }
+
 }
